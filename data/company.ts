@@ -1,22 +1,16 @@
 export const company = {
-  name: "AAM Partners LLC",
-  tagline: "Everything You Need. Delivered with Confidence.",
+  name: "LHAG HOLDINGS LLC",
+  shortName: "LHAG",
+  tagline: "Modern living, made for open air.",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace.",
-  email: "aampartnersllc1@gmail.com",
+    "LHAG HOLDINGS LLC is a contemporary lifestyle retailer offering home objects, outdoor living, travel, and everyday essentials — useful design with a calm, desert-modern sensibility.",
+  email: "LHAGholdingsLLC@gmail.com",
   address: {
-    street: "717 S Military Hwy",
-    city: "Virginia Beach",
-    state: "VA",
-    zip: "23464",
+    street: "11402 E HOLSTER DR",
+    city: "Tucson",
+    state: "AZ",
+    zip: "85749",
     country: "United States",
   },
-  social: {
-    instagram: "https://instagram.com/aampartnersllc",
-    facebook: "https://facebook.com/aampartnersllc",
-    twitter: "https://twitter.com/aampartnersllc",
-    pinterest: "https://pinterest.com/aampartnersllc",
-  },
-  hours: "Mon–Fri: 9am–6pm EST",
-  copyright: `© ${new Date().getFullYear()} AAM Partners LLC. All rights reserved.`,
+  copyright: `© ${new Date().getFullYear()} LHAG HOLDINGS LLC. All rights reserved.`,
 };

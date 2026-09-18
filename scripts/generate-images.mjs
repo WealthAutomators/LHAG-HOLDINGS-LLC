@@ -31,8 +31,8 @@ function createLogo() {
   </defs>
   <rect x="0" y="2" width="40" height="40" rx="10" fill="url(#logo-mark-bg)"/>
   <rect x="6" y="30" width="28" height="3.5" rx="1.75" fill="${colors.accent}"/>
-  <text x="20" y="21" text-anchor="middle" dominant-baseline="middle" fill="${colors.white}" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="-0.7">AAM</text>
-  <text x="50" y="19" fill="#6D28D9" font-family="system-ui, sans-serif" font-size="17" font-weight="800" letter-spacing="-0.4">AAM Partners</text>
+  <text x="20" y="21" text-anchor="middle" dominant-baseline="middle" fill="${colors.white}" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.4">LH</text>
+  <text x="50" y="19" fill="#3E4A40" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">LHAG HOLDINGS</text>
   <text x="50" y="34" fill="${colors.accent}" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="2.2">LLC</text>
 </svg>`;
 }
@@ -59,7 +59,7 @@ heroItems.forEach((item) => {
 
 const bannerItems = [
   { name: "promo-1.svg", label: "Upgrade Your Living", sub: "Shop Deals", bg: colors.primary, textColor: colors.white },
-  { name: "about.svg", label: "Shopping Made Easy", sub: "AAM Partners LLC", bg: "#F3E8FF" },
+  { name: "about.svg", label: "Useful Design", sub: "LHAG HOLDINGS LLC", bg: "#F6F1E8" },
   { name: "featured.svg", label: "Featured Products", sub: "Marketplace Favorites", bg: colors.primary, textColor: colors.white },
 ];
 fs.mkdirSync(path.join(root, "banners"), { recursive: true });

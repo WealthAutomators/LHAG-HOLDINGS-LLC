@@ -1,20 +1,16 @@
-import {
-  Feature,
-  HeroSlide,
-  PromoBanner,
-} from "@/types";
+import { Feature, HeroSlide, PromoBanner } from "@/types";
 
 export const heroSlides: HeroSlide[] = [
   {
     id: "1",
     image: "/hero/hero-1.jpg",
-    headline: "Everything Your Home Needs, All in One Place.",
+    headline: "Built around the way you live.",
     description:
-      "Shop electronics, home essentials, toys, beauty products, kitchen accessories and more at prices you'll love.",
-    ctaText: "Shop Collection",
+      "Home objects, outdoor living, and everyday essentials — designed with desert light, natural materials, and a quieter kind of utility.",
+    ctaText: "Shop the Collection",
     ctaLink: "/shop",
-    secondaryCtaText: "Today's Deals",
-    secondaryCtaLink: "/shop?sale=true",
+    secondaryCtaText: "Shop Home",
+    secondaryCtaLink: "/categories/home",
   },
 ];
 
@@ -22,123 +18,189 @@ export const features: Feature[] = [
   {
     id: "1",
     icon: "truck",
-    title: "Fast Shipping",
-    description: "Free shipping on orders over $75. Delivered in 3–5 business days.",
+    title: "Thoughtful Shipping",
+    description: "Complimentary shipping on orders over $75. Arrives in 3–5 business days.",
   },
   {
     id: "2",
     icon: "shield",
     title: "Secure Checkout",
-    description: "Your payment information is protected with industry-standard encryption.",
+    description: "A straightforward demo checkout with encrypted-style payment fields.",
   },
   {
     id: "3",
     icon: "rotate",
     title: "Easy Returns",
-    description: "Hassle-free 30-day returns on most items. We make it simple.",
+    description: "30-day returns on most items, unused and in original packaging.",
   },
   {
     id: "4",
     icon: "headphones",
-    title: "Customer Support",
-    description: "Our friendly team is available Mon–Fri to help with orders and questions.",
+    title: "Direct Support",
+    description: "Questions about an order or a product? Write to us by email.",
   },
   {
     id: "5",
     icon: "star",
-    title: "Trusted Quality",
-    description: "Every product is carefully selected for quality, value, and reliability.",
+    title: "Considered Selection",
+    description: "Every piece is chosen for usefulness, material, and how it lives in a room.",
   },
 ];
 
 export const dealsEndTime = new Date(Date.now() + 1000 * 60 * 60 * 18).toISOString();
 
 export const homepageDealsSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "air-fryer",
-  "dog-bed",
-  "bath-towel-set",
-  "sunglasses-classic",
+  "terracotta-floor-lamp",
+  "desert-weave-throw",
+  "stovetop-tea-kettle",
+  "canvas-patio-hammock",
+  "leather-holdall",
+  "sunlit-sunglasses",
 ] as const;
 
 export const homepageBestsellerSlugs = [
-  "wireless-earbuds",
-  "bluetooth-speaker",
-  "bath-towel-set",
-  "yoga-mat",
-  "kids-learning-tablet",
-  "coffee-grinder",
-  "dog-bed",
-  "electric-kettle",
+  "stoneware-everyday-mug",
+  "desert-weave-throw",
+  "canvas-weekender",
+  "studio-yoga-mat",
+  "slim-leather-wallet",
+  "portable-room-speaker",
+  "trail-insulated-bottle",
+  "stone-washed-towel-set",
 ] as const;
 
 export const homepageFeaturedSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "bath-towel-set",
-  "kids-learning-tablet",
-  "standing-desk-lamp",
-  "air-fryer",
-  "yoga-mat",
-  "dog-bed",
-  "coffee-grinder",
-  "bluetooth-speaker",
+  "terracotta-floor-lamp",
+  "low-oak-side-table",
+  "walnut-cutting-board",
+  "canvas-weekender",
+  "utility-overshirt",
+  "warm-resin-candle",
+  "everyday-cast-iron-skillet",
+  "everyday-daypack",
+  "adjustable-desk-light",
+  "curated-gift-box",
 ] as const;
 
 export const homepageNewArrivalSlugs = [
-  "stem-robot-kit",
-  "vitamin-c-serum-set",
-  "baby-monitor",
-  "foam-roller",
+  "horizon-line-print",
+  "floating-oak-shelf",
+  "ceramic-teapot",
+  "field-messenger-bag",
+  "soft-felt-hat",
+  "soft-crewneck-sweatshirt",
+  "desk-weekly-planner",
+  "reed-home-diffuser",
 ] as const;
+
+export const lhagEditSlugs = [
+  "clay-vessel-vase",
+  "stoneware-everyday-mug",
+  "weekend-picnic-blanket",
+  "everyday-crossbody",
+  "clothbound-notebook",
+  "warm-resin-candle",
+] as const;
+
+export const desertHomeSlugs = [
+  "terracotta-floor-lamp",
+  "desert-weave-throw",
+  "floating-oak-shelf",
+  "adobe-planter",
+  "quiet-wall-clock",
+  "decorative-serving-tray",
+] as const;
+
+export const outdoorWeekendSlugs = [
+  "weekend-picnic-blanket",
+  "canvas-patio-hammock",
+  "evening-patio-lantern",
+  "woven-picnic-basket",
+  "trail-insulated-bottle",
+  "open-country-binoculars",
+] as const;
+
+export const travelEverydaySlugs = [
+  "canvas-weekender",
+  "everyday-daypack",
+  "travel-document-cover",
+  "day-trip-tumbler",
+  "sunlit-sunglasses",
+  "leather-luggage-tag",
+] as const;
+
+export const editorialShowcase = {
+  title: "Modern living, naturally.",
+  description:
+    "A quieter interior: warm light, natural materials, and objects that earn their place on a table or a shelf.",
+  image: "/banners/featured.jpg",
+  ctaText: "Shop Home",
+  ctaLink: "/categories/home",
+  productSlugs: ["terracotta-floor-lamp", "clay-vessel-vase", "seagrass-storage-basket"] as const,
+};
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Upgrade Your Everyday Living",
+  title: "Everyday, refined.",
   description:
-    "Discover premium products for every room in your home, from smart electronics to comfortable essentials, all in one place.",
-  buttonText: "Shop Deals",
-  buttonLink: "/shop?sale=true",
-  image: "/banners/featured.jpg",
+    "Small upgrades for the way a house actually runs — from the entry table to the weekend bag.",
+  buttonText: "Shop New Arrivals",
+  buttonLink: "/new-arrivals",
+  image: "/banners/promo.jpg",
 };
 
 export const aboutSection = {
-  title: "Shopping Made Easy.",
+  title: "Useful design. Calm rooms. Open air.",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace. We focus on affordability, reliability, and a smooth shopping experience from browsing to checkout.",
+    "LHAG HOLDINGS LLC gathers contemporary lifestyle products for home, outdoor living, travel, and everyday carry. We look for pieces that feel considered without being precious — objects you use, not objects you display and forget.",
   checklist: [
-    "Wide selection across 12+ categories",
-    "Competitive prices on everyday essentials",
-    "Fast, reliable shipping nationwide",
-    "Dedicated customer support team",
+    "Home, kitchen, outdoor, and travel in one place",
+    "Materials that read warm, not loud",
+    "Practical scale for real rooms and real trips",
+    "A storefront built for browsing, not noise",
   ],
-  buttonText: "Learn More About Us",
+  buttonText: "Read Our Approach",
   buttonLink: "/about",
   image: "/banners/about.jpg",
 };
 
 export const featuredCollection = {
-  title: "Featured Products",
-  description:
-    "Hand-picked favorites across electronics, home, beauty, and more — everything you need in one marketplace.",
+  title: "Featured Collection",
+  description: "A first look at the pieces we keep coming back to — across rooms, roads, and weekends.",
   bannerImage: "/banners/featured.jpg",
-  categorySlug: "electronics",
+  categorySlug: "home",
 };
 
 export const bestSellerTabs = [
   { label: "All", slug: "all" },
-  { label: "Electronics", slug: "electronics" },
-  { label: "Home & Kitchen", slug: "home-kitchen" },
-  { label: "Beauty", slug: "beauty" },
-  { label: "Sports", slug: "sports-outdoors" },
+  { label: "Home", slug: "home" },
+  { label: "Kitchen", slug: "kitchen-dining" },
+  { label: "Travel", slug: "travel-road" },
+  { label: "Everyday", slug: "everyday" },
 ];
 
 export const newsletter = {
-  title: "Get Exclusive Deals Before Everyone Else",
-  description: "Subscribe for discounts, new arrivals, and weekly offers.",
-  placeholder: "Enter your email address",
+  title: "Notes from the edit",
+  description: "New arrivals and seasonal selections. No noise.",
+  placeholder: "Your email address",
   buttonText: "Subscribe",
+};
+
+export const brandIntro = {
+  eyebrow: "LHAG HOLDINGS LLC",
+  title: "A contemporary lifestyle shop with a desert-modern temperament.",
+  description:
+    "Warm rooms, open air, and the objects that move between them. We assemble a catalog for living well in strong light — not a souvenir shop, and not a wilderness outfitter.",
+};
+
+export const campaignBanner = {
+  eyebrow: "Desert Light",
+  title: "Home + outside, in the same register.",
+  description:
+    "The line between a living room and a patio should feel thin. Materials, color, and scale that hold up in sun as easily as they do indoors.",
+  ctaText: "Shop Outdoor + Leisure",
+  ctaLink: "/categories/outdoor-leisure",
+  image: "/banners/campaign.jpg",
 };
 
 export const sortOptions = [

@@ -5,33 +5,35 @@ import { Container } from "@/components/ui/container";
 
 export const metadata = {
   title: "Categories",
+  description: "Shop LHAG HOLDINGS LLC by lifestyle: Home, Kitchen, Outdoor, Travel, Everyday, and more.",
 };
 
 export default function CategoriesPage() {
   return (
-    <Container className="py-8 md:py-12">
-      <h1 className="text-3xl font-semibold tracking-tight">Shop by Category</h1>
-      <p className="mt-2 text-muted-foreground">Browse our full range of premium towels and accessories</p>
-      <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <Container className="py-12 md:py-16">
+      <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-accent">Collections</p>
+      <h1 className="font-display mt-2 text-4xl tracking-tight">Shop by category</h1>
+      <p className="mt-3 max-w-xl text-muted-foreground">
+        A contemporary lifestyle assortment — home, outdoor, travel, and everyday.
+      </p>
+      <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {categories.map((category) => (
-          <Link
-            key={category.id}
-            href={`/categories/${category.slug}`}
-            className="group overflow-hidden rounded-xl border border-border bg-white transition-shadow hover:shadow-md"
-          >
+          <Link key={category.id} href={`/categories/${category.slug}`} className="group overflow-hidden bg-card">
             <div className="relative aspect-[16/10] overflow-hidden bg-muted">
               <Image
                 src={category.image}
                 alt={category.name}
                 fill
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
                 sizes="(max-width: 768px) 100vw, 33vw"
               />
             </div>
-            <div className="p-5">
-              <h2 className="text-lg font-semibold group-hover:text-primary">{category.name}</h2>
+            <div className="border border-t-0 border-border p-5">
+              <h2 className="font-display text-2xl group-hover:text-primary">{category.name}</h2>
               <p className="mt-1 text-sm text-muted-foreground">{category.description}</p>
-              <p className="mt-2 text-xs text-muted-foreground">{category.productCount} products</p>
+              <p className="mt-2 text-xs uppercase tracking-[0.14em] text-muted-foreground">
+                {category.productCount} products
+              </p>
             </div>
           </Link>
         ))}

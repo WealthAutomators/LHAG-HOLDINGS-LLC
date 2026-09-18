@@ -11,14 +11,15 @@ export function FeaturedCollection() {
   const products = getProductsBySlugs(homepageFeaturedSlugs);
 
   return (
-    <section className="py-12 md:py-16">
+    <section className="bg-muted/40 py-16 md:py-24">
       <Container>
         <SectionHeading
+          eyebrow="Featured Collection"
           title={featuredCollection.title}
           subtitle={featuredCollection.description}
           viewMoreLink={`/categories/${featuredCollection.categorySlug}`}
         />
-        <Carousel slidesToShow={5} className="px-8">
+        <Carousel slidesToShow={4} className="px-8">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
