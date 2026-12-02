@@ -30,7 +30,7 @@ export default function AboutPage() {
               practical scale, and a calm visual presence.
             </p>
             <p className="mt-4">
-              The Tucson address informs the atmosphere — strong light, indoor/outdoor living, earth
+              The desert Southwest informs the atmosphere — strong light, indoor/outdoor living, earth
               tones — not a fictional heritage story. We do not claim ranch roots, founding myths, or
               awards. The shop is simply a considered assortment for the way people actually live.
             </p>

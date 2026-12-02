@@ -14,9 +14,6 @@ export function SiteHeader() {
       <div className="border-b border-border/80 bg-primary text-primary-foreground">
         <Container className="flex h-8 items-center justify-between gap-4 text-[11px] font-medium uppercase tracking-[0.18em]">
           <p className="truncate">Complimentary shipping on orders over $75</p>
-          <p className="hidden truncate sm:block">
-            {company.address.city}, {company.address.state}
-          </p>
           <a
             href={`mailto:${company.email}`}
             className="hidden truncate underline-offset-4 hover:underline md:block"

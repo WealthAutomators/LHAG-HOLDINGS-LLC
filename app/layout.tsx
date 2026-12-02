@@ -29,7 +29,6 @@ export const metadata: Metadata = {
     "home objects",
     "outdoor living",
     "travel essentials",
-    "Tucson",
     "desert modern",
   ],
   authors: [{ name: company.name }],
@@ -68,14 +67,6 @@ const jsonLd = {
       name: company.name,
       email: company.email,
       description: company.description,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: company.address.street,
-        addressLocality: company.address.city,
-        addressRegion: company.address.state,
-        postalCode: company.address.zip,
-        addressCountry: "US",
-      },
     },
     {
       "@type": "WebSite",
