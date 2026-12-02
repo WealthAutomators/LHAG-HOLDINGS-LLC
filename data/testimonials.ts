@@ -62,7 +62,7 @@ export const testimonials: Testimonial[] = [
     name: "Sofia P.",
     rating: 5,
     text: "Simple, well designed, and it just works. The Wood Chess Set gets used every day, and I still appreciate the storage for pieces every time.",
-    location: "Tucson, AZ",
+    location: "Austin, TX",
   },
   {
     id: "10",
