@@ -7,7 +7,6 @@ Built on the existing Next.js ecommerce engine (App Router, localStorage cart/wi
 ## Company
 
 - **LHAG HOLDINGS LLC**
-- 11402 E HOLSTER DR, TUCSON, AZ 85749
 - LHAGholdingsLLC@gmail.com
 
 ## Tech Stack
